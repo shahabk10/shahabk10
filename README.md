@@ -20,3 +20,11 @@ I'm currently working on Camouflage Object Detection using Deep Learning—build
 
   
 <!-- ( https://gprm.itsvg.in ) -->
+# Shahab Ullah Khattak — AI Engineer, Founder of Nexora AI
+
+**Shahab Ullah Khattak** is an AI engineer based in Islamabad, Pakistan, and the founder of **Nexora AI**, building AI chatbots, AI automation and agents, document AI (RAG), computer vision systems and AI-powered websites for international clients.
+
+🌐 **Official profile:** https://shahabk10.github.io/shahabkhattak-profile/
+
+---
+

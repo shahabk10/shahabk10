@@ -1,5 +1,7 @@
 # Shahab Ullah Khattak
 
+<p align="center"><img src="https://shahabk10.github.io/shahabkhattak-profile/shahab-profile.svg" alt="Shahab Ullah Khattak" width="180" height="180"></p>
+
 ### AI Engineer · Founder of Nexora AI · Islamabad, Pakistan
 
 I build practical AI systems with **Python** — computer vision, machine learning,
